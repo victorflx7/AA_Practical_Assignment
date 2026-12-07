@@ -52,9 +52,12 @@ Os resultados mostram que a temperatura exterior e os sistemas elétricos de cli
 ## Estrutura do Repositório
 
 ```text
-├── solucao.ipynb             # Notebook completo com EDA, limpeza, treino, gráficos e LOFO
-├── consumos_estimados.csv    # Saída final com 30.000 previsões (coluna consumo_kwh)
-└── README.md                 # Documentação do projeto
+├── trabalho.py           # Script principal com limpeza, comparação de modelos, previsão e LOFO
+├── solucao.ipynb         # Notebook com o fluxo completo, análises e gráficos
+├── consumos_estimados.csv # Saída final com 30.000 previsões (coluna consumo_kwh)
+├── dataset.csv           # Base de treino/validação (70.000 linhas)
+├── just_features.csv     # Base para previsão final (30.000 linhas)
+└── README.md             # Documentação do projeto
 ```
 
 ## Como Executar
